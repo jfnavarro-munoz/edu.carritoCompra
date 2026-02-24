@@ -1,0 +1,40 @@
+@charset "UTF-8";
+body { font-family: Arial; }
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.producto img {
+    width: 200px;
+    height: 200px;
+}
+
+.ticket {
+    border: 2px solid black;
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+}
+
+button {
+    margin-top: 5px;
+    padding: 5px 10px;
+}
