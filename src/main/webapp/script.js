@@ -116,7 +116,7 @@ let productos = [
 
 for (let i = 0; i < productos.length; i++) {
 
-    let boton = document.getElementById("bt" + (i + 1));
+    let boton = document.getElementById("btn" + (i + 1));
 
     boton.dataset.nombre = productos[i][0];
     boton.dataset.coste = productos[i][1];
